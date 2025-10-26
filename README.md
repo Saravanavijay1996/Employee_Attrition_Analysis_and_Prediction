@@ -68,15 +68,6 @@ Employee turnover creates significant challenges such as higher recruitment cost
 ---
 
 
-## 📷 Streamlit App Features  
-- **Introduction Page** – Project overview.  
-- **Dataset & EDA Page** – Data preview, summary statistics, and visualizations (attrition distribution, age distribution, performance rating).  
-- **Prediction Page** –  
-  - Attrition prediction (Yes/No).  
-  - Performance rating prediction (1–4).  
-
----
-
 ## 🛠️ Tech Stack  
 - **Python**  
 - **Pandas, NumPy, Scikit-learn** – Data preprocessing & ML models  
