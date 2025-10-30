@@ -79,3 +79,11 @@ Employee turnover creates significant challenges such as higher recruitment cost
 
 ## 📢 Conclusion  
 This project provides HR professionals with a **data-driven approach to employee retention**. By predicting attrition and identifying the key drivers, organizations can implement **targeted strategies** to improve employee satisfaction, reduce costs, and enhance workforce stability.  
+
+---
+
+## 👨‍💻 Created By
+
+**Saravana vijay M**
+
+---
